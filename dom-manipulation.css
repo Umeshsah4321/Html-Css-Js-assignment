@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #f3f6fb;
+}
+
+body {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.hero {
+    padding: 52px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(130deg, #142d5c, #2563a6);
+}
+
+.hero h1 {
+    margin: 8px 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.hero p {
+    margin: 8px auto 0;
+    max-width: 650px;
+    color: #e2eafa;
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.container {
+    width: min(100% - 32px, 960px);
+    margin: 28px auto 50px;
+}
+
+.exercise {
+    margin: 18px 0;
+    padding: 24px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(20, 45, 92, 0.06);
+}
+
+.exercise h2 {
+    margin-top: 0;
+    color: #183b70;
+    font-size: 1.25rem;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563a6;
+}
+
+button {
+    margin: 10px 7px 0 0;
+    padding: 10px 16px;
+    color: white;
+    background: #245b9b;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #173f73;
+}
+
+button.secondary {
+    background: #475569;
+}
+
+button.light {
+    color: #24344d;
+    background: #e8eef6;
+}
+
+.button-row, .input-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.input-row input {
+    flex: 1 1 220px;
+}
+
+.sample {
+    padding: 12px;
+    border-radius: 8px;
+    background: #edf2f7;
+}
+
+.counter {
+    margin: 0;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+#animalImage {
+    display: block;
+    width: min(100%, 360px);
+    height: 220px;
+    margin: 12px 0;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.message {
+    min-height: 1.5em;
+    color: #17633b;
+    font-weight: 700;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 16px;
+}
+
+.form-grid > div {
+    min-width: 0;
+}
+
+.bonus {
+    border: 2px solid #c7d8ee;
+}
+
+.bonus .eyebrow {
+    color: #55749a;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    white-space: nowrap;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    color: #183b70;
+    background: #edf3fa;
+}
+
+.delete-btn {
+    margin: 0;
+    padding: 6px 10px;
+    background: #b42318;
+}
+
+footer {
+    padding: 22px;
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .exercise {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
